@@ -1,0 +1,610 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#16102a">
+  <meta name="description" content="Yuktha C M — a freelance writer and web developer turning ideas into clear words, playful websites, and useful little tools. Come explore.">
+  <meta property="og:title" content="Yuktha C M — Ideas, made to click.">
+  <meta property="og:description" content="A little wordplay. A little code. A lot of personality. Explore my freelance writing and web projects.">
+  <meta property="og:type" content="website">
+  <title>Yuktha C M — Ideas, made to click.</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage-600.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-400.ttf" as="font" type="font/ttf" crossorigin>
+
+  <!-- Stylesheets: tokens first (single source of truth), then fonts, then layers. -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/dialog.css">
+  <link rel="stylesheet" href="css/motion.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Scripts: defer order matters — core sets up the namespace the rest use. -->
+  <script src="js/core.js" defer></script>
+  <script src="js/theme.js" defer></script>
+  <script src="js/motion.js" defer></script>
+  <script src="js/reveal.js" defer></script>
+  <script src="js/nav.js" defer></script>
+  <script src="js/playground.js" defer></script>
+  <script src="js/filters.js" defer></script>
+  <script src="js/dialog.js" defer></script>
+  <script src="js/brief.js" defer></script>
+  <script src="js/clock.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body class="studio-home" data-theme="dark" data-motion="on">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+
+  <!-- ===== HEADER ===== -->
+  <div class="header-shell">
+    <header class="studio-header wrap">
+      <a class="studio-brand" href="#main" aria-label="Yuktha C M, home">
+        <span class="brand-mark">y.</span>
+        <span>yuktha<span class="brand-period">.</span><small>INDEPENDENT CREATIVE</small></span>
+      </a>
+      <nav class="studio-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#work" data-nav="work">The work<span>01</span></a>
+        <a href="#services" data-nav="services">What I do<span>02</span></a>
+        <a href="#process" data-nav="process">How I work<span>03</span></a>
+        <a href="#about" data-nav="about">The human<span>07</span></a>
+      </nav>
+      <div class="header-tools">
+        <button class="icon-button" id="theme-toggle" aria-label="Switch to light theme" title="Switch theme" type="button" data-js hidden><span aria-hidden="true">☼</span></button>
+        <button class="motion-control" id="motion-toggle" type="button" aria-pressed="true" data-js hidden><span class="motion-icon" aria-hidden="true">Ⅱ</span><span class="motion-label">Motion on</span></button>
+        <a class="hello-link" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation" data-js hidden><span></span><span></span></button>
+      </div>
+    </header>
+  </div>
+
+  <main id="main">
+    <!-- ===== 00. HERO + IDEA PLAYGROUND ===== -->
+    <section class="intro-stage wrap" aria-labelledby="intro-title">
+      <div class="intro-copy">
+        <p class="open-status"><span aria-hidden="true"></span> A FRESH PERSPECTIVE FOR YOUR NEXT PROJECT</p>
+        <h1 id="intro-title">
+          Your ideas.<br>Made to<br>
+          <span class="kinetic-word" id="hero-word">click.</span>
+          <svg class="headline-spark" aria-hidden="true" viewBox="0 0 100 100">
+            <path d="m50 0 10 32 29-21-21 29 32 10-32 10 21 29-29-21-10 32-10-32-29 21 21-29L0 50l32-10-21-29 29 21Z"/>
+          </svg>
+        </h1>
+        <p class="intro-description">Hey, I’m <strong>Yuktha.</strong> I bring words and websites to life.<br class="desktop-break"> A freelance writer, web developer, and curious human<br class="desktop-break"> who likes making the useful feel a little unexpected.</p>
+        <div class="intro-actions">
+          <a class="pill-button primary-pill" href="#work">Meet the work <span aria-hidden="true">↗</span></a>
+          <a class="quiet-link" href="#contact">Or, tell me your idea <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="intro-bottom">
+          <span class="location-label"><span aria-hidden="true">↗</span> BASED IN INDIA. OPEN TO EVERYWHERE.</span>
+          <a class="scroll-cue" href="#work" aria-label="Scroll to selected work"><span aria-hidden="true">↓</span> SCROLL A LITTLE</a>
+        </div>
+      </div>
+
+      <div class="creation-stage" id="creation-stage">
+        <div class="stage-orbit orbit-one" aria-hidden="true"></div>
+        <div class="stage-orbit orbit-two" aria-hidden="true"></div>
+        <div class="floating-tag tag-code" aria-hidden="true">&lt;good-ideas /&gt;</div>
+        <div class="floating-tag tag-note" aria-hidden="true">a little human magic <span>✳</span></div>
+        <svg class="stage-star" aria-hidden="true" viewBox="0 0 100 100"><path d="m50 0 10 32 29-21-21 29 32 10-32 10 21 29-29-21-10 32-10-32-29 21 21-29L0 50l32-10-21-29 29 21Z"/></svg>
+        <div class="playground-float">
+          <div class="playground-card" id="playground-card">
+            <div class="playground-top">
+              <span><i></i><i></i><i></i></span>
+              <span>THE LITTLE IDEA STUDIO</span>
+              <span aria-hidden="true">↗</span>
+            </div>
+            <div class="studio-tabs" role="group" aria-label="Choose a creative playground" data-js hidden>
+              <button type="button" data-studio="write" aria-pressed="false" aria-controls="studio-write">Aa <span>Write</span></button>
+              <button type="button" data-studio="build" aria-pressed="true" aria-controls="studio-build">&lt;/&gt; <span>Build</span></button>
+              <button type="button" data-studio="tools" aria-pressed="false" aria-controls="studio-tools">⌘ <span>Simplify</span></button>
+            </div>
+
+            <!-- Build tab -->
+            <div class="studio-panel" id="studio-build">
+              <div class="mini-website" id="mini-website">
+                <div class="mini-site-nav"><span>something good<span>®</span></span><span aria-hidden="true">☰</span></div>
+                <span class="mini-site-eyebrow">YOUR NEXT BIG THING</span>
+                <h2>Small site.<br><em>Big energy.</em></h2>
+                <p>A digital home with a personality.</p>
+                <button class="mini-site-button" id="make-pop" type="button" data-js hidden>Make it pop <span aria-hidden="true">↗</span></button>
+                <div class="mini-flower" aria-hidden="true"><span>✳</span></div>
+                <div class="pop-particles" aria-hidden="true"></div>
+              </div>
+              <div class="playground-bottom">
+                <span>Give it your colour.</span>
+                <div class="colour-swatches" role="group" aria-label="Preview colour" data-js hidden>
+                  <button type="button" data-colour="violet" aria-label="Violet preview" aria-pressed="true"></button>
+                  <button type="button" data-colour="pink" aria-label="Pink preview" aria-pressed="false"></button>
+                  <button type="button" data-colour="lime" aria-label="Lime preview" aria-pressed="false"></button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Write tab -->
+            <div class="studio-panel" id="studio-write" hidden>
+              <div class="writing-playground">
+                <span class="mini-site-eyebrow">SAME IDEA. BETTER WORDS.</span>
+                <p class="before-copy">“We leverage innovative solutions to optimise your digital presence.”</p>
+                <span class="rewrite-arrow" aria-hidden="true">↓ LET’S MAKE THAT HUMAN</span>
+                <p class="after-copy" id="tone-output" aria-live="polite">A website that helps the right people find you.</p>
+                <span class="sample-label">An illustrative copy exercise</span>
+              </div>
+              <div class="playground-bottom">
+                <span>Pick a tone.</span>
+                <div class="tone-buttons" role="group" aria-label="Writing tone">
+                  <button type="button" data-tone="clear" aria-pressed="true">Clear</button>
+                  <button type="button" data-tone="warm" aria-pressed="false">Warm</button>
+                  <button type="button" data-tone="bold" aria-pressed="false">Bold</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Simplify tab -->
+            <div class="studio-panel" id="studio-tools" hidden>
+              <div class="terminal-playground">
+                <div class="terminal-label"><span class="terminal-led"></span> A TINY WORKFLOW / SIMULATION</div>
+                <code>~ python agent.py demo</code>
+                <ol id="terminal-lines">
+                  <li>One idea. A few less repetitive tasks.</li>
+                  <li class="terminal-muted">Ready when you are<span class="terminal-caret">_</span></li>
+                </ol>
+                <p id="terminal-status" role="status"></p>
+              </div>
+              <div class="playground-bottom">
+                <span>Less busywork. More making.</span>
+                <button class="run-demo" id="run-demo" type="button">Run demo ↗</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="playground-caption" data-js hidden><span aria-hidden="true">↖</span> Not a screenshot. Go on, play a little.</p>
+      </div>
+    </section>
+
+    <!-- ===== TICKER ===== -->
+    <div class="ticker-band" aria-label="Content that connects. Websites with personality. Useful little tools.">
+      <div class="ticker-track" aria-hidden="true">
+        <div class="ticker-group"><span>CONTENT THAT CONNECTS</span><b>✳</b><span>WEBSITES WITH PERSONALITY</span><b>✳</b><span>USEFUL LITTLE TOOLS</span><b>✳</b></div>
+        <div class="ticker-group"><span>CONTENT THAT CONNECTS</span><b>✳</b><span>WEBSITES WITH PERSONALITY</span><b>✳</b><span>USEFUL LITTLE TOOLS</span><b>✳</b></div>
+      </div>
+    </div>
+
+    <!-- ===== 01. SELECTED WORK ===== -->
+    <section class="studio-section wrap" id="work" aria-labelledby="work-title">
+      <div class="studio-section-head" data-reveal>
+        <div>
+          <p class="index-label"><span>01 /</span> SELECTED EXPERIMENTS</p>
+          <h2 id="work-title">Less talk.<br>More <em>show &amp; tell.</em></h2>
+        </div>
+        <div class="section-side">
+          <p>A few things made out of curiosity.<br>Some words. Some code. All hands-on.</p>
+          <div class="work-filters" role="group" aria-label="Filter selected work" data-js hidden>
+            <button type="button" data-filter="all" aria-pressed="true">All <span data-filter-count>03</span></button>
+            <button type="button" data-filter="writing" aria-pressed="false">Writing <span data-filter-count>01</span></button>
+            <button type="button" data-filter="web" aria-pressed="false">Web &amp; tools <span data-filter-count>02</span></button>
+          </div>
+          <a class="shelf-link" href="work.html">See the whole shelf <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <span class="sr-only" id="filter-status" role="status"></span>
+      <div class="project-grid" id="project-grid">
+        <article class="project-card" data-kind="writing" data-reveal>
+          <div class="project-art editorial-art">
+            <span class="art-topline">THE LEARNING NOTES <span>VOL. 001</span></span>
+            <div class="editorial-title">Start small.<br>Learn by<br><em>doing.</em></div>
+            <span class="editorial-scribble" aria-hidden="true">↝</span>
+            <span class="editorial-stamp">5 FREE<br>RESOURCES<br><b aria-hidden="true">↗</b></span>
+            <span class="art-bottomline">A guide for your first line of code.</span>
+            <button class="preview-trigger" type="button" data-preview="writing" data-js hidden aria-label="Preview the writing sample">Take a peek <span aria-hidden="true">↗</span></button>
+          </div>
+          <div class="project-info">
+            <div class="project-topics"><span>CONTENT WRITING</span><span>SELF-INITIATED</span></div>
+            <h3><a href="samples/learning-to-code.html">A less overwhelming start to coding <span aria-hidden="true">↗</span></a></h3>
+            <p>Turning a big topic into small, practical next steps.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-kind="web" data-reveal>
+          <div class="project-art app-art">
+            <span class="art-topline">LITTLE LEDGER <span>WEB APP / 001</span></span>
+            <div class="ledger-window">
+              <div class="ledger-window-head"><span>little ledger<span>●</span></span><span>↗</span></div>
+              <span class="ledger-caption">THE LITTLE THINGS ADD UP.</span>
+              <div class="ledger-figure">₹680<span>sample spending</span></div>
+              <div class="animated-bars" aria-hidden="true">
+                <i style="--bar:42%;--i:0"></i><i style="--bar:67%;--i:1"></i><i style="--bar:38%;--i:2"></i><i style="--bar:92%;--i:3"></i><i style="--bar:60%;--i:4"></i><i style="--bar:76%;--i:5"></i><i style="--bar:46%;--i:6"></i>
+              </div>
+              <div class="ledger-window-bottom"><span>Food</span><span>Travel</span><span>Home</span></div>
+            </div>
+            <span class="app-badge">Actually<br><em>works.</em></span>
+            <button class="preview-trigger" type="button" data-preview="ledger" data-js hidden aria-label="Try the Little Ledger demo">Try it right here <span aria-hidden="true">↗</span></button>
+          </div>
+          <div class="project-info">
+            <div class="project-topics"><span>HTML / CSS / JAVASCRIPT</span><span>INTERACTIVE DEMO</span></div>
+            <h3><a href="projects/little-ledger.html">Small expenses. A clearer picture. <span aria-hidden="true">↗</span></a></h3>
+            <p>Add, filter, save, and export. A useful little browser app.</p>
+          </div>
+        </article>
+
+        <article class="project-card wide-project" data-kind="web" data-reveal>
+          <div class="automation-art" aria-hidden="true">
+            <div class="automation-symbol">&gt;_</div>
+            <div class="automation-path"><span>idea</span><i></i><span>draft</span><i></i><span>next step ↗</span></div>
+          </div>
+          <div class="project-info">
+            <div class="project-topics"><span>PYTHON / API INTEGRATIONS</span><span>PERSONAL PROJECT</span></div>
+            <h3><a href="projects/freelance-agent.html">More making. Less managing. <span aria-hidden="true">↗</span></a></h3>
+            <p>A command-line assistant for a freelance workflow. Here’s what’s inside.</p>
+            <button class="inline-preview" type="button" data-preview="agent" data-js hidden>Explore the build <span aria-hidden="true">↗</span></button>
+          </div>
+        </article>
+      </div>
+      <p class="honest-note">A growing collection of self-initiated, AI-assisted projects. Every project includes its context.</p>
+    </section>
+
+    <!-- ===== 02. SERVICES ===== -->
+    <section class="services-block" id="services" aria-labelledby="services-title">
+      <div class="wrap studio-section">
+        <div class="studio-section-head" data-reveal>
+          <div>
+            <p class="index-label"><span>02 /</span> YOUR IDEA, MY NEXT TAB</p>
+            <h2 id="services-title">Pick your next<br><em>good thing.</em></h2>
+          </div>
+          <p class="section-description">A clear brief. A manageable scope.<br>A little care in every detail.</p>
+        </div>
+        <div class="offer-grid">
+          <article class="offer-card" data-reveal>
+            <span class="offer-icon writing-icon" aria-hidden="true">Aa</span>
+            <span class="offer-number">01</span>
+            <h3>Make it<br>make sense.</h3>
+            <p>Words that sound human and give your readers something useful.</p>
+            <ul>
+              <li>Blog posts &amp; practical guides</li>
+              <li>Website &amp; landing-page copy</li>
+              <li>Content edits &amp; product descriptions</li>
+            </ul>
+            <a href="#contact" data-service="Content writing">I need the words <span aria-hidden="true">↗</span></a>
+            <a class="example-link" href="samples/learning-to-code.html">See an example <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="offer-card" data-reveal>
+            <span class="offer-icon web-icon" aria-hidden="true">&lt;/&gt;</span>
+            <span class="offer-number">02</span>
+            <h3>Give it<br>a digital home.</h3>
+            <p>A thoughtful website that looks good and feels good to use.</p>
+            <ul>
+              <li>Responsive landing pages</li>
+              <li>Personal &amp; business websites</li>
+              <li>Small tools &amp; website updates</li>
+            </ul>
+            <a href="#contact" data-service="Web development">I need the website <span aria-hidden="true">↗</span></a>
+            <a class="example-link" href="projects/little-ledger.html">See an example <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="offer-card" data-reveal>
+            <span class="offer-icon combo-icon" aria-hidden="true">✳</span>
+            <span class="offer-number">03</span>
+            <h3>Bring it<br>all together.</h3>
+            <p>The page and the words, thinking in the same direction.</p>
+            <ul>
+              <li>Copy + a focused landing page</li>
+              <li>A consistent tone &amp; visual feel</li>
+              <li>An agreed, simple handover</li>
+            </ul>
+            <a href="#contact" data-service="Words + website">Let’s do both <span aria-hidden="true">↗</span></a>
+            <a class="example-link" href="work.html">See an example <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 03. HOW I WORK ===== -->
+    <section class="studio-section wrap process-section" id="process" aria-labelledby="process-title">
+      <div class="studio-section-head" data-reveal>
+        <div>
+          <p class="index-label"><span>03 /</span> HOW I WORK</p>
+          <h2 id="process-title">From scribble<br><em>to shipped.</em></h2>
+        </div>
+        <p class="section-description">Four steps. No mystery<br>meat in the middle.</p>
+      </div>
+      <ol class="process-steps">
+        <li class="process-step" data-reveal>
+          <span class="step-number" aria-hidden="true">01</span>
+          <div>
+            <h3>Hello, roughly.</h3>
+            <p>A paragraph, a bullet list, a voice note — whatever you’ve got. I ask a few questions and say honestly if I’m not the right fit.</p>
+          </div>
+        </li>
+        <li class="process-step" data-reveal>
+          <span class="step-number" aria-hidden="true">02</span>
+          <div>
+            <h3>Edges agreed.</h3>
+            <p>Scope, timeline, price, and revisions — in writing, before anything starts. That’s also where the budget range gets set.</p>
+          </div>
+        </li>
+        <li class="process-step" data-reveal>
+          <span class="step-number" aria-hidden="true">03</span>
+          <div>
+            <h3>Make it in the open.</h3>
+            <p>You get something real to react to early. We review it against the brief and use the agreed feedback rounds to refine the details.</p>
+          </div>
+        </li>
+        <li class="process-step" data-reveal>
+          <span class="step-number" aria-hidden="true">04</span>
+          <div>
+            <h3>Handover, tidy box.</h3>
+            <p>Files, source, and a short note on how to use them. We agree any ongoing support as part of the scope.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== 04. PROJECT SCOPE ===== -->
+    <section class="scope-block" id="scope" aria-labelledby="scope-title">
+      <div class="wrap studio-section">
+        <div class="studio-section-head" data-reveal>
+          <div>
+            <p class="index-label"><span>04 /</span> START WITH SOMETHING USEFUL</p>
+            <h2 id="scope-title">Big idea.<br><em>Clear first version.</em></h2>
+          </div>
+          <p class="section-description">Three ways to frame a brief.<br>We agree the details together.</p>
+        </div>
+        <div class="scope-grid">
+          <article class="scope-card" data-reveal>
+            <span class="scope-label">WORDS WITH A JOB TO DO</span>
+            <h3>One clear piece.</h3>
+            <p>A practical guide, a page of copy, or a careful edit with a defined audience.</p>
+            <ul>
+              <li>Reader + purpose</li>
+              <li>Outline + tone</li>
+              <li>Draft + agreed review</li>
+            </ul>
+            <a href="samples/learning-to-code.html">Explore the writing sample <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="scope-card scope-featured" data-reveal>
+            <span class="scope-label">A SMALL, WORKING BUILD</span>
+            <h3>A focused tool.</h3>
+            <p>Start with one useful task. Give it a considered interface and a complete workflow.</p>
+            <ul>
+              <li>Core interaction</li>
+              <li>Responsive interface</li>
+              <li>Source + handover notes</li>
+            </ul>
+            <a href="projects/little-ledger.html">Try a working example <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="scope-card" data-reveal>
+            <span class="scope-label">ONE COHERENT EXPERIENCE</span>
+            <h3>Words + website.</h3>
+            <p>A page with a clear message, useful structure, and a next step that makes sense.</p>
+            <ul>
+              <li>Content + page structure</li>
+              <li>Visual direction</li>
+              <li>Build + agreed review</li>
+            </ul>
+            <a href="#contact" data-service="Words + website">Sketch a combined brief <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+        <p class="scope-note" data-reveal>Bring the goal, audience, and any constraints. Deliverables, timeline, revisions, and a quote are agreed for the specific project.</p>
+      </div>
+    </section>
+
+    <!-- ===== 05. WHAT YOU CAN EXPECT ===== -->
+    <section class="studio-section wrap expect-section" id="expect" aria-labelledby="expect-title">
+      <div class="studio-section-head" data-reveal>
+        <div>
+          <p class="index-label"><span>05 /</span> WHAT YOU CAN EXPECT</p>
+          <h2 id="expect-title">My word,<br><em>in writing.</em></h2>
+        </div>
+        <p class="section-description">A few principles for<br>a thoughtful collaboration.</p>
+      </div>
+      <ul class="expect-list">
+        <li data-reveal><span aria-hidden="true">✳</span><p><strong>A clear scope before any work begins.</strong> You’ll know exactly what’s in, what’s out, and what it costs.</p></li>
+        <li data-reveal><span aria-hidden="true">✳</span><p><strong>A price that doesn’t move unless the scope does.</strong> Changes get discussed first, quoted second.</p></li>
+        <li data-reveal><span aria-hidden="true">✳</span><p><strong>Drafts you can react to early.</strong> Feedback happens in the middle, not in a panic at the end.</p></li>
+        <li data-reveal><span aria-hidden="true">✳</span><p><strong>Honest use of AI, disclosed.</strong> Every project here says how it was made. For client work, we agree the boundaries up front.</p></li>
+        <li data-reveal><span aria-hidden="true">✳</span><p><strong>Your details stay yours.</strong> No mailing lists, no reselling, no “synergies” with third parties.</p></li>
+        <li data-reveal><span aria-hidden="true">✳</span><p><strong>If something slips, you hear it from me first.</strong> Bad news travels fastest when it’s mine.</p></li>
+      </ul>
+    </section>
+
+    <!-- ===== 06. FAQ ===== -->
+    <section class="studio-section wrap faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="studio-section-head" data-reveal>
+        <div>
+          <p class="index-label"><span>06 /</span> FAIR QUESTIONS</p>
+          <h2 id="faq-title">Ask away.<br><em>Nothing awkward.</em></h2>
+        </div>
+        <p class="section-description">The practical bits,<br>before we start.</p>
+      </div>
+      <div class="faq-list">
+        <details data-reveal>
+          <summary>Do you work with clients outside India? <span aria-hidden="true">+</span></summary>
+          <p>I’m open to working across time zones. The clock in the about section shows IST; we can agree a practical rhythm for messages and feedback.</p>
+        </details>
+        <details data-reveal>
+          <summary>What do you need from me to start? <span aria-hidden="true">+</span></summary>
+          <p>Your goal, your audience, and a rough timeline. Add those to the brief builder below, or email your notes directly.</p>
+        </details>
+        <details data-reveal>
+          <summary>How do payments work? <span aria-hidden="true">+</span></summary>
+          <p>We agree the scope and quote first, then confirm payment terms in writing before the work begins.</p>
+        </details>
+        <details data-reveal>
+          <summary>Do you use AI in your work? <span aria-hidden="true">+</span></summary>
+          <p>Yes, and I say so. It helps me research and draft faster; the editing, the judgement, and the final words are mine. If you need purely human-written copy, tell me early and we’ll scope it that way.</p>
+        </details>
+        <details data-reveal>
+          <summary>Can I see more work? <span aria-hidden="true">+</span></summary>
+          <p><a href="work.html">The shelf</a> holds all six projects in one place — the writing sample, the working web app and the Python case study, plus a live one-page site, a 3D demo and a full-stack build with its source code.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== 07. ABOUT ===== -->
+    <section class="studio-section wrap human-section" id="about" aria-labelledby="about-title">
+      <div class="human-art" data-reveal>
+        <span class="human-art-label">THE HUMAN BEHIND THE TABS</span>
+        <div class="human-monogram" aria-hidden="true">Y<span>.</span></div>
+        <span class="human-sticker sticker-one">Curiosity,<br>on repeat.</span>
+        <span class="human-sticker sticker-two" aria-hidden="true">✳</span>
+        <div class="local-time"><span><i aria-hidden="true"></i> INDIA / LOCAL TIME</span><time id="india-clock">UTC +05:30</time></div>
+      </div>
+      <div class="human-copy" data-reveal>
+        <p class="index-label"><span>07 /</span> OH HEY, I’M YUKTHA</p>
+        <h2 id="about-title">Curious mind.<br><em>Builder energy.</em></h2>
+        <p>I like the bit where a messy idea starts making sense. Sometimes that means finding the right sentence. Sometimes it means making a button do something useful.</p>
+        <p>I’m based in India, building a freelance practice around writing and web development. I’m here for focused projects, thoughtful collaboration, and the small details that make something feel considered.</p>
+        <div class="human-details">
+          <details>
+            <summary>What working together looks like <span aria-hidden="true">+</span></summary>
+            <p>We start with your goal, audience, budget, and timing. Then agree on the scope, milestones, and revisions before I start creating. You get a draft, space for feedback, and a clear handover.</p>
+          </details>
+          <details>
+            <summary>A little context on the samples <span aria-hidden="true">+</span></summary>
+            <p>The work here is self-initiated and made with AI assistance. These are examples to explore, not claims about paid client work. Each project explains what it does and how it was made.</p>
+          </details>
+        </div>
+        <a class="quiet-link" href="#contact">Sound like your kind of person? <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <!-- ===== 08. CONTACT ===== -->
+    <section class="enquiry-section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap enquiry-layout">
+        <div class="enquiry-copy" data-reveal>
+          <p class="index-label">08 / GOOD THINGS START WITH A HELLO</p>
+          <h2 id="contact-title">Got an idea?<br>Let’s give<br>it <em>life.</em><span aria-hidden="true">↗</span></h2>
+          <p>A website, a story, or something that’s<br>still a scribble. I’m listening.</p>
+          <div class="direct-contact">
+            <a href="mailto:cm.yuktha13@gmail.com">cm.yuktha13@gmail.com <span aria-hidden="true">↗</span></a>
+            <button class="copy-button" type="button" data-copy-email hidden>Copy email</button>
+          </div>
+          <p class="copy-status" role="status" aria-live="polite"></p>
+          <span class="contact-footnote">BASED IN INDIA. BUILT FOR COLLABORATION.</span>
+        </div>
+
+        <div class="brief-builder" data-reveal data-js hidden>
+          <div class="brief-title">
+            <span class="brief-led" aria-hidden="true"></span>
+            <h3>Let’s sketch your brief.</h3>
+            <span>↘</span>
+          </div>
+          <p>A few details. A better first conversation.</p>
+          <form id="brief-form">
+            <fieldset class="brief-services">
+              <legend>I’m looking for…</legend>
+              <label><input type="radio" name="service" value="Content writing" checked><span>Words</span></label>
+              <label><input type="radio" name="service" value="Web development"><span>A website</span></label>
+              <label><input type="radio" name="service" value="Words + website"><span>A bit of both</span></label>
+            </fieldset>
+            <div class="brief-row">
+              <div class="brief-field">
+                <label for="client-name">Your name</label>
+                <input id="client-name" name="name" autocomplete="name" placeholder="What should I call you?" maxlength="70" required>
+              </div>
+              <div class="brief-field">
+                <label for="brief-timing">Your timeline</label>
+                <select id="brief-timing" name="timing">
+                  <option>Flexible — let’s discuss</option>
+                  <option>Within 2 weeks</option>
+                  <option>This month</option>
+                  <option>Next month</option>
+                </select>
+              </div>
+            </div>
+            <div class="brief-field">
+              <label for="brief-description">A little about your idea</label>
+              <textarea id="brief-description" name="description" rows="3" maxlength="700" placeholder="What are we making, and who is it for?" required></textarea>
+            </div>
+            <div class="brief-field">
+              <label for="brief-budget">Your working budget <span>(optional)</span></label>
+              <input id="brief-budget" name="budget" maxlength="80" placeholder="A range, if you have one">
+            </div>
+            <button class="pill-button brief-submit" type="submit">Create my enquiry <span aria-hidden="true">↗</span></button>
+          </form>
+          <div class="brief-result" id="brief-result" hidden>
+            <span class="brief-result-label">YOUR EMAIL DRAFT</span>
+            <pre id="brief-preview" tabindex="0"></pre>
+            <div class="brief-result-actions">
+              <a class="pill-button primary-pill" id="send-brief" href="mailto:cm.yuktha13@gmail.com">Open email app ↗</a>
+              <button id="copy-brief" type="button">Copy draft</button>
+            </div>
+          </div>
+          <p class="brief-status" id="brief-status" role="status" aria-live="polite"></p>
+          <p class="brief-fineprint">This prepares an email. Nothing is sent automatically.</p>
+        </div>
+
+        <noscript><p>Email me a short description of your project, timeline, and budget to get started.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="studio-footer wrap">
+    <div class="footer-top">
+      <a class="studio-brand" href="#main"><span class="brand-mark">y.</span><span>Good words.<br>Good code. Good energy.</span></a>
+      <div>
+        <span>CONTENT WRITING &amp; WEB DEVELOPMENT</span>
+        <a href="work.html">All projects ↗</a>
+        <a href="#main">Back to the good stuff ↑</a>
+      </div>
+    </div>
+    <a class="giant-signature" href="#main" aria-label="Yuktha — back to top">yuktha<span aria-hidden="true">✳</span></a>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Yuktha C M.</span>
+      <span>A small corner of the internet, made with care.</span>
+      <a href="mailto:cm.yuktha13@gmail.com">Say hello ↗</a>
+    </div>
+  </footer>
+
+  <!-- ===== PROJECT PREVIEW DIALOG ===== -->
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header">
+      <div>
+        <span class="index-label" id="dialog-kind">PROJECT PREVIEW</span>
+        <h2 id="dialog-title">A closer look.</h2>
+      </div>
+      <button class="dialog-close" id="close-dialog" type="button" aria-label="Close project preview">×</button>
+    </div>
+    <div class="dialog-content">
+      <div data-project-panel="writing" hidden>
+        <div class="dialog-editorial">
+          <span>THE LEARNING NOTES / SELF-INITIATED SAMPLE</span>
+          <h3>Start coding<br>without spending first.</h3>
+          <p>You don’t need to subscribe to everything, and you don’t need to learn every language at once.</p>
+        </div>
+        <p>If you’re a college student with a limited budget, learning to code can feel like one more expense. The useful question is: <strong>what would you like to make?</strong> A personal webpage is a good first answer.</p>
+        <p>This sample walks a beginner through five free resources and a small project to put them to use. Developed with AI assistance and edited to remove unsupported claims.</p>
+      </div>
+      <div data-project-panel="ledger" hidden>
+        <p class="iframe-note">A real, working demo. Try adding an expense. Data stays in this browser.</p>
+        <iframe id="ledger-frame" title="Interactive Little Ledger expense tracker" data-src="projects/little-ledger.html?embed=1"></iframe>
+      </div>
+      <div data-project-panel="agent" hidden>
+        <div class="dialog-terminal">
+          <span>PERSONAL PROJECT / PYTHON</span>
+          <pre><code>&gt; find an opportunity
+&gt; draft a proposal
+&gt; review and send it yourself
+&gt; track the next step<span class="terminal-caret">_</span></code></pre>
+        </div>
+        <h3>One workflow, a few commands.</h3>
+        <p>An AI-assisted command-line tool that stores freelance leads, creates proposal drafts, and keeps a local pipeline in CSV. Built around my own freelance search, with substantial AI coding assistance.</p>
+        <p>The case study explains the implementation and current limitations. The tool helps organise the process; it doesn’t automatically apply or guarantee work.</p>
+      </div>
+    </div>
+    <div class="dialog-footer">
+      <a class="pill-button primary-pill" id="dialog-link" href="samples/learning-to-code.html">Open full project ↗</a>
+      <span>SELF-INITIATED / AI-ASSISTED</span>
+    </div>
+  </dialog>
+</body>
+</html>

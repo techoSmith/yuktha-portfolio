@@ -1,0 +1,166 @@
+/*
+ * dialog.css - native <dialog> project preview. Pairs with dialog.js.
+ */
+
+/* ===== PROJECT PREVIEW DIALOG ===== */
+.project-dialog {
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-xl);
+  padding: 0;
+  width: min(820px, calc(100% - 36px));
+  max-height: 88vh;
+  max-height: 88dvh;
+  overflow: auto;
+  box-shadow: var(--shadow-dialog);
+}
+
+.project-dialog::backdrop {
+  background: rgb(10 6 24 / 80%);
+  backdrop-filter: blur(9px);
+}
+
+.project-dialog[open] {
+  animation: dialog-in var(--duration-base) var(--ease-out) both;
+}
+
+.dialog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 25px 30px 20px;
+  border-bottom: 1px solid var(--edge);
+  position: sticky;
+  top: 0;
+  background: var(--surface);
+  z-index: var(--z-dialog-header);
+}
+
+.dialog-header .index-label {
+  font-size: 8px;
+}
+
+.dialog-header h2 {
+  font-size: 27px;
+  letter-spacing: -1px;
+  margin: 8px 0 0;
+}
+
+.dialog-close {
+  display: grid;
+  place-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--edge);
+  border-radius: 50%;
+  background: none;
+  color: var(--text);
+  font-size: 25px;
+  flex-shrink: 0;
+}
+
+.dialog-close:hover {
+  color: var(--brand-pink);
+  border-color: var(--brand-pink);
+}
+
+.dialog-content {
+  padding: 25px 30px;
+}
+
+.dialog-content p {
+  font-size: 13px;
+  color: var(--soft);
+  line-height: 1.9;
+}
+
+.dialog-content h3 {
+  font-size: 27px;
+  letter-spacing: -1px;
+}
+
+.dialog-editorial {
+  background: var(--brand-violet-soft);
+  color: var(--on-color);
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.dialog-editorial>span {
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+.dialog-editorial h3 {
+  font-size: 44px;
+  line-height: 1.1;
+  letter-spacing: -1.9px;
+  margin-block: 25px;
+}
+
+.dialog-editorial>p {
+  color: var(--on-color-soft);
+  margin-bottom: 0;
+}
+
+.dialog-content .iframe-note {
+  font-size: 11px;
+  margin-bottom: 15px;
+}
+
+#ledger-frame {
+  width: 100%;
+  height: 560px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--paper);
+}
+
+.dialog-terminal {
+  background: var(--panel-deep);
+  color: var(--brand-lime);
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 28px;
+}
+
+.dialog-terminal>span {
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+.dialog-terminal pre {
+  font-size: 16px;
+  line-height: 2;
+  overflow: auto;
+  margin: 23px 0 0;
+}
+
+.dialog-footer {
+  padding: 18px 30px;
+  border-top: 1px solid var(--edge);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.dialog-footer>span {
+  color: var(--soft);
+  font-size: 7px;
+  letter-spacing: 1px;
+}
+
+.dialog-footer .pill-button {
+  font-size: 11px;
+  padding: 12px 18px;
+  min-height: 45px;
+}
+
+body.dialog-open {
+  overflow: hidden;
+}

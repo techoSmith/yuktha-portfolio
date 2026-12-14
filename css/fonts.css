@@ -1,0 +1,31 @@
+/*
+ * fonts.css - @font-face for the locally hosted fonts (assets/fonts).
+ * SIL Open Font License files sit next to the .ttf files. Nothing is
+ * loaded from the network: the site works offline.
+ */
+
+/* Locally hosted, SIL Open Font License fonts; see assets/fonts. */
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("../assets/fonts/bricolage-600.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("../assets/fonts/dm-sans-400.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("../assets/fonts/dm-sans-700.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}

@@ -1,0 +1,195 @@
+/*
+ * tokens.css - the single source of truth for the design system.
+ *
+ * Loaded FIRST on every page. Shared design decisions live here; component
+ * artwork can keep optical offsets and illustration dimensions locally.
+ *
+ * Groups, in order:
+ *   1. Font families      5. Motion (durations, easings)
+ *   2. Type scale         6. Z-index layers
+ *   3. Spacing scale      7. Brand palette (theme independent)
+ *   4. Radii + shadows    8. Theme variables (dark / light / reading pages)
+ *
+ * Note: media-query breakpoints cannot use custom properties, so the widths
+ * are documented in ARCHITECTURE.md and at the top of css/responsive.css.
+ */
+
+/* ===== 1. FONT FAMILIES =====
+ * The @font-face declarations that load the actual .ttf files are in fonts.css. */
+:root {
+  --font-display: "Bricolage Grotesque", Arial, sans-serif;
+  --font-body: "DM Sans", Arial, sans-serif;
+  --font-mono: Consolas, "Courier New", monospace;
+  --font-accent: Georgia, "Times New Roman", serif; /* the italic "voice" in headlines */
+}
+
+/* ===== 2. TYPE SCALE =====
+ * Small sizes are used a lot (labels, tags, captions), so they are tokens.
+ * Headline sizes are clamped so they scale between 320px and 1440px. */
+:root {
+  --text-micro: 7px; /* eyebrows, stickers */
+  --text-tiny: 8px; /* tags, meta rows */
+  --text-small: 9px; /* captions */
+  --text-ui: 10px; /* buttons, list items */
+  --text-body-sm: 11px; /* supporting copy */
+  --text-body: 12px; /* default small body */
+  --text-body-lg: 13px; /* body copy */
+  --text-lead: 16px; /* intro paragraphs */
+  --text-title: 24px; /* card titles */
+  --text-h3: clamp(28px, 3vw, 34px); /* card headings */
+  --text-h2: clamp(44px, 4.7vw, 66px); /* section headings */
+  --text-h1: clamp(72px, 7.25vw, 104px); /* hero headline */
+}
+
+/* ===== 3. SPACING + LAYOUT =====
+ * 4px base for layout. Illustration offsets are intentionally independent. */
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --space-28: 112px;
+  --section-space: 112px;
+  --width-studio: 1240px;
+  --width-reading: 1180px;
+  --anchor-offset: 110px;
+}
+
+/* ===== 4. RADII + SHADOWS ===== */
+:root {
+  --radius-sm: 6px;
+  --radius-md: 11px;
+  --radius-lg: 17px;
+  --radius-xl: 20px;
+  --radius-pill: 99px;
+  --radius-round: 50%;
+  /* Hard offset shadows are part of the sticker / paper look - keep them opaque. */
+  --shadow-card: 9px 12px 0 rgb(22 16 42 / 12%);
+  --shadow-lift: 0 24px 80px rgb(22 16 42 / 18%);
+  --shadow-tag: 0 7px 20px rgb(22 16 42 / 14%);
+  --shadow-hover: 0 7px 0 rgb(22 16 42 / 12%);
+  --shadow-dialog: 0 30px 150px rgb(10 6 24 / 60%);
+  --glow-violet: 0 0 25px rgb(124 92 255 / 45%);
+  --glow-lime: 0 0 0 5px rgb(201 242 77 / 14%);
+}
+
+/* ===== 5. MOTION =====
+ * CSS animation timings and JS orchestration share these tokens. JS reads the
+ * --time-* millisecond values through Yuktha.timing() in core.js.
+ * Keyframes and the pause contract live in motion.css. */
+:root {
+  --duration-fast: 200ms;
+  --duration-base: 350ms;
+  --duration-slow: 700ms;
+  --duration-pop: 800ms;
+  --duration-spin: 24s;
+  --duration-spin-slow: 38s;
+  --duration-float: 8s;
+  --duration-drift: 7s;
+  --duration-nudge: 3s;
+  --duration-pulse: 2.7s;
+  --duration-ticker: 36s;
+  --duration-bars: 5s;
+  --duration-travel: 2.5s;
+  --duration-blink: 1s;
+  --time-headline: 6500ms;
+  --time-demo-step: 400ms;
+  --time-demo-finish: 1900ms;
+  --time-pop-cleanup: 900ms;
+  --ease-out: cubic-bezier(.2, .8, .2, 1);
+  --ease-in-out: ease-in-out;
+}
+
+/* ===== 6. Z-INDEX LAYERS =====
+ * Never invent a new z-index; add a layer here so the order stays obvious. */
+:root {
+  --z-content: 1;
+  --z-art: 3;
+  --z-sticker: 4;
+  --z-dialog-header: 5;
+  --z-header: 50;
+  --z-progress: 100;
+  --z-skip: 110;
+}
+
+/* ===== 7. BRAND PALETTE =====
+ * Theme independent. These four accents carry the whole personality:
+   * electric violet, acid lime, soft hot pink, deep indigo ink. */
+:root {
+  --brand-ink: #16102a; /* the dark canvas */
+  --brand-paper: #fbf7ee; /* the light canvas */
+  --brand-violet: #7c5cff; /* solid violet fills */
+  --brand-violet-soft: #b39bff; /* violet that reads as text on dark */
+  --brand-violet-deep: #5a2fe0; /* violet that reads as text on paper */
+  --brand-violet-mist: #c8b4ff; /* pale violet block (writing sample art) */
+  --brand-lime: #c9f24d; /* the loud one - always with dark ink on top */
+  --brand-violet-wash: #e9e2ff; /* writing playground */
+  --brand-pink: #ff8fc4;
+  --brand-pink-deep: #b51c64; /* pink text on paper */
+
+  /* Ink and lines used ON the bright blocks above. */
+  --on-color: #16102a;
+  --on-color-soft: #4a4468;
+  --line-on-color: rgb(22 16 42 / 18%);
+
+  /* Surfaces for the light components that never switch theme
+     (the playground card, its tabs, buttons and small charts). */
+  --surface-paper: #fbf7ee;
+  --line-on-paper: #ddd4c4;
+  --ink-on-paper: #1b1533;
+  --ink-on-paper-soft: #5d5670;
+
+  /* Component panels with a fixed look in both themes. */
+  --panel-deep: #241a4d; /* automation / terminal artwork */
+  --panel-terminal: #1b1440; /* the hero terminal */
+  --panel-terminal-soft: #a79ad6;
+  --panel-terminal-muted: #8f83c4;
+  --status-live: #6f9c00; /* the pulsing "available" dot in light theme */
+}
+
+/* ===== 8. THEME VARIABLES =====
+ * The homepage reads these; switching data-theme on <body> swaps the set.
+ * Dark is the default because the site ships with data-theme="dark". */
+.studio-home {
+  color-scheme: dark;
+  --canvas: var(--brand-ink);
+  --surface: #1f1840;
+  --surface-raised: #2a2154;
+  --text: #f4f1ff;
+  --soft: #b7aedf;
+  --edge: #3a3166;
+  --accent: var(--brand-violet-soft);
+}
+
+.studio-home[data-theme="light"] {
+  color-scheme: light;
+  --canvas: var(--brand-paper);
+  --surface: #f2ecdf;
+  --surface-raised: #e9e1cd;
+  --text: #171232;
+  --soft: #575078;
+  --edge: #ded4bd;
+  --accent: var(--brand-violet-deep);
+}
+
+/* Reading pages (writing sample, demos, case study, projects index) are always
+ * light. The names below are the ones those pages already use. */
+:root {
+  --paper: var(--brand-paper);
+  --white: #fffefa;
+  --ink: #171232;
+  --muted: #575078;
+  --line: #ded4bd;
+  --accent-fill: var(--brand-lime); /* filled accent surfaces */
+  --accent-ink: var(--brand-violet-deep); /* accent text, links, focus rings */
+  --accent-mist: #e6dfff; /* pale accent background */
+  --radius: 18px;
+  --font: var(--font-body);
+}

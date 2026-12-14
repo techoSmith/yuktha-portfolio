@@ -1,0 +1,1775 @@
+/*
+ * responsive.css - homepage layout overrides, loaded last.
+ * Shared breakpoint vocabulary: 1200 (compact desktop), 980 (tablet),
+ * 740 (stack / mobile menu), 480 (narrow phone); 1600 expands the hero.
+ * Use literal px in queries: CSS variables do not work in media conditions.
+ * Reading/work/ledger keep their own queries using the same vocabulary.
+ * OS motion preferences are in base.css; reveal overrides are below.
+ */
+
+@media (min-width: 1600px) {
+  .intro-stage {
+    min-height: 830px;
+  }
+
+  .studio-home {
+    --text-h1: 112px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .studio-home {
+    --text-h1: 88px;
+  }
+
+  .studio-home .wrap {
+    width: calc(100% - 80px);
+  }
+
+  .studio-nav {
+    gap: 20px;
+  }
+
+  .studio-nav a {
+    font-size: 11px;
+  }
+
+  .header-tools {
+    gap: 10px;
+  }
+
+  .motion-label {
+    display: none;
+  }
+
+  .motion-control {
+    width: 20px;
+    justify-content: center;
+  }
+
+  .intro-stage {
+    gap: 35px;
+    min-height: 710px;
+    padding-block: 55px;
+  }
+
+  .intro-copy h1 {
+    letter-spacing: -5px;
+  }
+
+  .headline-spark {
+    width: 60px;
+    height: 60px;
+    right: 1%;
+  }
+
+  .intro-description {
+    font-size: 12px;
+  }
+
+  .desktop-break {
+    display: none;
+  }
+
+  .intro-bottom {
+    gap: 10px;
+  }
+
+  .location-label {
+    font-size: 6px;
+    letter-spacing: .6px;
+  }
+
+  .creation-stage {
+    height: 515px;
+  }
+
+  .playground-float {
+    left: 1%;
+    width: 98%;
+  }
+
+  .mini-website h2 {
+    font-size: 35px;
+  }
+
+  .mini-flower {
+    right: -25px;
+  }
+
+  .tag-code {
+    right: -5px;
+    top: 35px;
+    font-size: 10px;
+  }
+
+  .tag-note {
+    left: -15px;
+    bottom: 17px;
+  }
+
+  .playground-caption {
+    bottom: -25px;
+    font-size: 10px;
+  }
+
+  .open-status {
+    font-size: 7px;
+    letter-spacing: 1.2px;
+  }
+
+  .editorial-title {
+    font-size: 53px;
+  }
+
+  .editorial-scribble {
+    right: 19%;
+    font-size: 80px;
+  }
+
+  .editorial-stamp {
+    height: 95px;
+    width: 95px;
+    right: 23px;
+    bottom: 100px;
+  }
+
+  .ledger-window {
+    padding: 22px;
+    width: 83%;
+  }
+
+  .project-info h3 {
+    font-size: 22px;
+  }
+
+  .offer-card {
+    padding: 25px;
+  }
+
+  .offer-card h3 {
+    font-size: 31px;
+  }
+
+  .offer-card li {
+    font-size: 9px;
+  }
+
+  .human-section {
+    gap: 60px;
+  }
+
+  .human-copy h2 {
+    font-size: 47px;
+  }
+
+  .human-art {
+    min-height: 430px;
+  }
+
+  .human-monogram {
+    font-size: 225px;
+  }
+
+  .enquiry-layout {
+    gap: 50px;
+  }
+
+  .enquiry-copy h2 {
+    font-size: 82px;
+  }
+
+  .brief-builder {
+    padding: 27px;
+  }
+
+  .brief-title h3 {
+    font-size: 23px;
+  }
+
+  .direct-contact>a {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 980px) {
+  .studio-home {
+    --text-h1: 76px;
+    --section-space: 85px;
+  }
+
+  .studio-home .wrap {
+    width: calc(100% - 56px);
+  }
+
+  .studio-header {
+    gap: 20px;
+    height: 85px;
+  }
+
+  .studio-brand {
+    font-size: 23px;
+  }
+
+  .studio-brand small {
+    font-size: 6px;
+    letter-spacing: 1px;
+  }
+
+  .brand-mark {
+    width: 38px;
+    height: 38px;
+    font-size: 32px;
+  }
+
+  .studio-nav {
+    gap: 17px;
+  }
+
+  .studio-nav a {
+    font-size: 10px;
+  }
+
+  .studio-nav a span {
+    display: none;
+  }
+
+  .hello-link {
+    font-size: 11px;
+    padding: 8px 13px;
+    gap: 12px;
+  }
+
+  .header-tools {
+    gap: 9px;
+  }
+
+  .intro-stage {
+    gap: 20px;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .intro-copy h1 {
+    letter-spacing: -4px;
+  }
+
+  .headline-spark {
+    width: 48px;
+    height: 48px;
+    right: 0;
+  }
+
+  .intro-actions {
+    gap: 19px;
+  }
+
+  .pill-button {
+    font-size: 11px;
+    padding: 12px 19px;
+    min-height: 48px;
+    gap: 24px;
+  }
+
+  .quiet-link {
+    font-size: 10px;
+  }
+
+  .intro-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 28px;
+    gap: 14px;
+  }
+
+  .location-label {
+    font-size: 7px;
+  }
+
+  .creation-stage {
+    height: 500px;
+  }
+
+  .playground-card {
+    padding-inline: 13px;
+  }
+
+  .studio-tabs button {
+    padding: 7px;
+    font-size: 10px;
+  }
+
+  .studio-tabs button>span {
+    font-size: 9px;
+  }
+
+  .mini-website {
+    padding: 17px;
+    min-height: 252px;
+  }
+
+  .mini-website h2 {
+    font-size: 32px;
+  }
+
+  .mini-flower {
+    right: -35px;
+    bottom: -27px;
+  }
+
+  .mini-flower span {
+    font-size: 125px;
+  }
+
+  .playground-bottom>span {
+    font-size: 8px;
+  }
+
+  .colour-swatches {
+    gap: 5px;
+  }
+
+  .tag-note {
+    bottom: 19px;
+    font-size: 10px;
+    padding: 8px 12px;
+  }
+
+  .playground-caption {
+    right: -6px;
+    bottom: -19px;
+  }
+
+  .stage-star {
+    width: 55px;
+    height: 55px;
+    left: -5px;
+    top: 30px;
+  }
+
+  .writing-playground, .terminal-playground {
+    min-height: 252px;
+    padding: 18px;
+  }
+
+  .after-copy {
+    font-size: 23px;
+  }
+
+  .terminal-playground ol {
+    font-size: 9px;
+  }
+
+  .terminal-playground>code {
+    font-size: 10px;
+  }
+
+  .terminal-label {
+    font-size: 6px;
+  }
+
+  .ticker-group {
+    gap: 28px;
+    padding-block: 19px;
+  }
+
+  .ticker-group span {
+    font-size: 18px;
+  }
+
+  .studio-section-head h2 {
+    font-size: 50px;
+  }
+
+  .index-label {
+    font-size: 8px;
+    margin-bottom: 21px;
+  }
+
+  .project-grid {
+    gap: 22px;
+  }
+
+  .project-art {
+    height: 330px;
+    padding: 24px;
+  }
+
+  .editorial-title {
+    font-size: 46px;
+    margin-top: 30px;
+  }
+
+  .editorial-stamp {
+    width: 79px;
+    height: 79px;
+    font-size: 8px;
+    right: 19px;
+    bottom: 88px;
+  }
+
+  .editorial-scribble {
+    font-size: 65px;
+    right: 18%;
+  }
+
+  .art-bottomline {
+    display: none;
+  }
+
+  .art-topline {
+    font-size: 6px;
+  }
+
+  .app-badge {
+    width: 70px;
+    height: 70px;
+    font-size: 12px;
+    right: 13px;
+  }
+
+  .ledger-window {
+    width: 91%;
+    padding: 18px 20px;
+    margin-top: 24px;
+  }
+
+  .ledger-window-head {
+    font-size: 14px;
+    margin-bottom: 14px;
+  }
+
+  .ledger-figure {
+    font-size: 37px;
+  }
+
+  .ledger-figure>span {
+    display: none;
+  }
+
+  .animated-bars {
+    height: 50px;
+  }
+
+  .project-info h3 {
+    font-size: 21px;
+  }
+
+  .project-topics {
+    gap: 8px;
+    font-size: 6px;
+    letter-spacing: .7px;
+  }
+
+  .project-topics>span+span::before {
+    margin-right: 8px;
+  }
+
+  .wide-project {
+    grid-template-columns: .9fr 1.1fr;
+  }
+
+  .wide-project .project-info {
+    padding: 27px;
+  }
+
+  .automation-path {
+    gap: 6px;
+    font-size: 8px;
+  }
+
+  .automation-path i {
+    width: 15px;
+  }
+
+  .offer-grid {
+    gap: 15px;
+  }
+
+  .offer-card {
+    padding: 24px 21px;
+  }
+
+  .offer-card h3 {
+    font-size: 28px;
+  }
+
+  .offer-card>p {
+    font-size: 11px;
+  }
+
+  .offer-card li {
+    font-size: 9px;
+    line-height: 1.6;
+  }
+
+  .offer-card>a {
+    font-size: 10px;
+  }
+
+  .offer-number {
+    right: 22px;
+  }
+
+  .human-section {
+    gap: 40px;
+  }
+
+  .human-art {
+    padding: 24px;
+    min-height: 370px;
+  }
+
+  .human-monogram {
+    font-size: 195px;
+  }
+
+  .sticker-one {
+    padding: 15px;
+    font-size: 17px;
+    top: 98px;
+    right: 0;
+  }
+
+  .sticker-two {
+    font-size: 80px;
+  }
+
+  .local-time>span {
+    font-size: 6px;
+  }
+
+  .local-time>time {
+    font-size: 11px;
+  }
+
+  .human-copy h2 {
+    font-size: 41px;
+  }
+
+  .human-copy>p:not(.index-label) {
+    font-size: 12px;
+  }
+
+  .enquiry-layout {
+    gap: 30px;
+  }
+
+  .enquiry-copy h2 {
+    font-size: 71px;
+  }
+
+  .enquiry-copy h2>span {
+    font-size: 80px;
+    margin-left: 18px;
+  }
+
+  .enquiry-copy>p:not(.index-label):not(.copy-status) {
+    font-size: 12px;
+  }
+
+  .brief-builder {
+    padding: 23px;
+  }
+
+  .brief-title h3 {
+    font-size: 20px;
+  }
+
+  .brief-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .direct-contact>a {
+    font-size: 13px;
+  }
+
+  .contact-footnote {
+    letter-spacing: .7px;
+    font-size: 6px;
+  }
+
+  .scope-grid {
+    gap: 15px;
+  }
+
+  .scope-card {
+    padding: 24px 21px;
+  }
+}
+
+@media (max-width: 740px) {
+  .studio-home {
+    --text-h1: 100px;
+    --section-space: 75px;
+  }
+
+  .studio-home .wrap {
+    width: calc(100% - 44px);
+  }
+
+  .studio-header {
+    height: 80px;
+  }
+
+  .studio-brand small {
+    display: none;
+  }
+
+  .studio-brand {
+    font-size: 25px;
+    gap: 10px;
+  }
+
+  .studio-home.js-enabled .studio-nav {
+    display: none;
+    position: absolute;
+    top: 79px;
+    left: 0;
+    right: 0;
+    background: var(--surface);
+    border-bottom: 1px solid var(--edge);
+    padding: 23px;
+    gap: 0;
+    flex-direction: column;
+  }
+
+  .studio-home.js-enabled .studio-nav.is-open {
+    display: flex;
+  }
+
+  .studio-nav a {
+    padding: 12px 5px;
+    font-size: 16px;
+  }
+
+  .studio-nav a span {
+    display: inline;
+    margin-left: 10px;
+  }
+
+  .studio-home:not(.js-enabled) .studio-nav {
+    gap: 10px;
+    flex-wrap: wrap;
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .studio-home:not(.js-enabled) .studio-header {
+    height: auto;
+    padding-block: var(--space-4);
+    flex-wrap: wrap;
+    gap: var(--space-3);
+  }
+
+  .studio-home:not(.js-enabled) .studio-nav a {
+    font-size: 10px;
+  }
+
+  .menu-toggle {
+    display: flex;
+    width: 32px;
+    height: 36px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    background: transparent;
+    border: 0;
+    padding: 5px;
+  }
+
+  .menu-toggle>span {
+    display: block;
+    height: 1px;
+    width: 20px;
+    background: var(--text);
+    transition: transform var(--duration-fast);
+  }
+
+  .menu-toggle[aria-expanded="true"]>span:first-child {
+    transform: translateY(3px) rotate(45deg);
+  }
+
+  .menu-toggle[aria-expanded="true"]>span:last-child {
+    transform: translateY(-3px) rotate(-45deg);
+  }
+
+  .header-tools {
+    gap: 12px;
+  }
+
+  .hello-link {
+    padding: 8px 13px;
+  }
+
+  .intro-stage {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding-block: 48px 63px;
+  }
+
+  .intro-copy {
+    max-width: 570px;
+  }
+
+  .intro-copy h1 {
+    letter-spacing: -5px;
+    max-width: 520px;
+  }
+
+  .headline-spark {
+    width: 68px;
+    height: 68px;
+    right: 6%;
+  }
+
+  .open-status {
+    font-size: 8px;
+    letter-spacing: 1.2px;
+  }
+
+  .intro-description {
+    font-size: 14px;
+    max-width: 450px;
+  }
+
+  .intro-actions {
+    gap: 26px;
+  }
+
+  .pill-button {
+    padding: 15px 22px;
+    font-size: 12px;
+  }
+
+  .quiet-link {
+    font-size: 11px;
+  }
+
+  .intro-bottom {
+    flex-direction: row;
+    align-items: center;
+    max-width: 470px;
+  }
+
+  .creation-stage {
+    max-width: 490px;
+    width: 100%;
+    height: 525px;
+    margin: 0 auto;
+  }
+
+  .playground-float {
+    left: 6%;
+    width: 87%;
+  }
+
+  .playground-card {
+    padding-inline: 18px;
+  }
+
+  .stage-star {
+    left: 3px;
+    top: 28px;
+    width: 68px;
+    height: 68px;
+  }
+
+  .tag-code {
+    right: 4%;
+    font-size: 11px;
+  }
+
+  .tag-note {
+    bottom: 22px;
+    left: 2px;
+    font-size: 11px;
+    padding: 12px 16px;
+  }
+
+  .playground-caption {
+    bottom: -17px;
+    right: 3%;
+    font-size: 11px;
+  }
+
+  .mini-website {
+    min-height: 268px;
+    padding: 20px 22px;
+  }
+
+  .mini-website h2 {
+    font-size: 39px;
+  }
+
+  .mini-flower {
+    right: -11px;
+    bottom: -19px;
+  }
+
+  .mini-flower span {
+    font-size: 149px;
+  }
+
+  .studio-tabs button {
+    padding: 8px 12px;
+  }
+
+  .studio-tabs button>span {
+    font-size: 10px;
+  }
+
+  .writing-playground, .terminal-playground {
+    min-height: 268px;
+    padding: 22px;
+  }
+
+  .after-copy {
+    font-size: 27px;
+  }
+
+  .playground-bottom>span {
+    font-size: 9px;
+  }
+
+  .terminal-playground ol {
+    font-size: 10px;
+  }
+
+  .terminal-playground>code {
+    font-size: 12px;
+  }
+
+  .studio-section-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 35px;
+  }
+
+  .studio-section-head h2 {
+    font-size: 52px;
+  }
+
+  .section-side {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .section-side>p {
+    margin: 0;
+  }
+
+  .project-grid {
+    gap: 20px;
+  }
+
+  .project-art {
+    height: 300px;
+    padding: 22px;
+  }
+
+  .editorial-title {
+    font-size: 43px;
+    margin-top: 25px;
+  }
+
+  .editorial-scribble {
+    display: none;
+  }
+
+  .editorial-stamp {
+    right: 11px;
+    height: 67px;
+    width: 67px;
+    font-size: 7px;
+    bottom: 77px;
+  }
+
+  .editorial-stamp b {
+    font-size: 17px;
+  }
+
+  .app-badge {
+    height: 60px;
+    width: 60px;
+    font-size: 10px;
+    right: 10px;
+    top: 49px;
+  }
+
+  .ledger-window {
+    padding: 16px;
+    margin-top: 26px;
+    width: 100%;
+  }
+
+  .ledger-window-head {
+    font-size: 12px;
+  }
+
+  .ledger-caption {
+    font-size: 5px;
+  }
+
+  .ledger-figure {
+    font-size: 33px;
+  }
+
+  .animated-bars {
+    gap: 6px;
+    height: 45px;
+  }
+
+  .preview-trigger {
+    right: 13px;
+    bottom: 13px;
+    padding: 10px 13px;
+    font-size: 9px;
+  }
+
+  .project-info h3 {
+    font-size: 21px;
+  }
+
+  .project-info>p {
+    font-size: 11px;
+  }
+
+  .wide-project {
+    grid-template-columns: 1fr;
+  }
+
+  .automation-art {
+    min-height: 170px;
+    flex-direction: row;
+    gap: 35px;
+  }
+
+  .automation-path {
+    font-size: 10px;
+    gap: 8px;
+  }
+
+  .automation-path i {
+    width: 25px;
+  }
+
+  .wide-project .project-info {
+    padding: 26px;
+  }
+
+  .offer-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .offer-card {
+    padding: 32px;
+  }
+
+  .offer-card h3 {
+    font-size: 36px;
+  }
+
+  .offer-card>p {
+    font-size: 13px;
+    max-width: none;
+  }
+
+  .offer-card li {
+    font-size: 12px;
+  }
+
+  .offer-card>a {
+    font-size: 13px;
+  }
+
+  .offer-number {
+    right: 33px;
+  }
+
+  .section-description {
+    margin: 0;
+  }
+
+  .human-section {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .human-art {
+    max-width: 400px;
+    width: 100%;
+    min-height: 420px;
+    justify-self: center;
+  }
+
+  .human-monogram {
+    font-size: 225px;
+  }
+
+  .sticker-one {
+    top: 115px;
+    font-size: 21px;
+    right: 11px;
+  }
+
+  .sticker-two {
+    font-size: 95px;
+    bottom: 60px;
+  }
+
+  .local-time>span {
+    font-size: 7px;
+  }
+
+  .human-copy h2 {
+    font-size: 52px;
+  }
+
+  .human-copy>p:not(.index-label) {
+    font-size: 14px;
+  }
+
+  .human-details summary {
+    font-size: 13px;
+  }
+
+  .enquiry-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .enquiry-section {
+    padding-block: 60px;
+  }
+
+  .enquiry-copy h2 {
+    font-size: 88px;
+    max-width: 500px;
+  }
+
+  .enquiry-copy h2>span {
+    font-size: 104px;
+    margin-left: 30px;
+  }
+
+  .enquiry-copy>p:not(.index-label):not(.copy-status) {
+    font-size: 14px;
+  }
+
+  .direct-contact>a {
+    font-size: 17px;
+  }
+
+  .contact-footnote {
+    font-size: 7px;
+    margin-top: 25px;
+  }
+
+  .brief-builder {
+    padding: 30px;
+  }
+
+  .brief-title h3 {
+    font-size: 27px;
+  }
+
+  .brief-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+  }
+
+  .brief-field label, .brief-services legend {
+    font-size: 11px;
+  }
+
+  .brief-field input, .brief-field select, .brief-field textarea {
+    font-size: 12px;
+  }
+
+  .studio-footer {
+    padding-top: 40px;
+  }
+
+  .giant-signature {
+    font-size: 21vw;
+    letter-spacing: -9px;
+    margin-block: 30px;
+  }
+
+  .footer-bottom {
+    font-size: 8px;
+  }
+
+  .footer-bottom>span:nth-child(2) {
+    display: none;
+  }
+
+  .process-steps, .expect-list, .scope-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .scope-featured, .scope-featured:hover {
+    transform: none;
+  }
+
+  .faq-list summary {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .studio-home {
+    --text-h1: clamp(60px, 19vw, 88px);
+    --section-space: 65px;
+  }
+
+  .studio-home .wrap {
+    width: calc(100% - 36px);
+  }
+
+  .studio-header {
+    height: 73px;
+    gap: 12px;
+  }
+
+  .studio-brand {
+    font-size: 23px;
+    gap: 9px;
+  }
+
+  .brand-mark {
+    height: 34px;
+    width: 34px;
+    font-size: 30px;
+    border-radius: 9px;
+  }
+
+  .header-tools {
+    gap: 9px;
+  }
+
+  .icon-button {
+    width: 31px;
+    height: 31px;
+    font-size: 20px;
+  }
+
+  .hello-link {
+    display: none;
+  }
+
+  .motion-control {
+    width: 21px;
+  }
+
+  .studio-home.js-enabled .studio-nav {
+    top: 72px;
+  }
+
+  .intro-stage {
+    padding-top: 36px;
+    gap: 20px;
+  }
+
+  .open-status {
+    font-size: 6px;
+    letter-spacing: 1px;
+    gap: 9px;
+    margin-bottom: 25px;
+  }
+
+  .open-status>span {
+    width: 5px;
+    height: 5px;
+  }
+
+  .intro-copy h1 {
+    letter-spacing: -4px;
+    line-height: 1;
+    margin-bottom: 25px;
+  }
+
+  .headline-spark {
+    width: 57px;
+    height: 57px;
+    right: 3%;
+    bottom: 11px;
+  }
+
+  .intro-description {
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+  .intro-actions {
+    gap: 19px;
+  }
+
+  .pill-button {
+    font-size: 11px;
+    padding: 13px 18px;
+    gap: 18px;
+  }
+
+  .quiet-link {
+    font-size: 10px;
+    gap: 9px;
+  }
+
+  .intro-bottom {
+    margin-top: 28px;
+  }
+
+  .location-label {
+    font-size: 6px;
+    letter-spacing: .5px;
+  }
+
+  .scroll-cue {
+    font-size: 6px;
+    letter-spacing: .3px;
+    gap: 6px;
+  }
+
+  .scroll-cue>span {
+    width: 22px;
+    height: 22px;
+    font-size: 11px;
+  }
+
+  .creation-stage {
+    height: 492px;
+  }
+
+  .stage-orbit {
+    width: 100%;
+    left: 0;
+  }
+
+  .playground-float {
+    top: 80px;
+    width: 94%;
+    left: 3%;
+  }
+
+  .playground-card {
+    padding-inline: 13px;
+    border-radius: 12px;
+  }
+
+  .playground-top {
+    padding-block: 14px;
+    font-size: 6px;
+    letter-spacing: .9px;
+  }
+
+  .studio-tabs {
+    margin-bottom: 10px;
+  }
+
+  .studio-tabs button {
+    padding: 6px 8px;
+  }
+
+  .studio-tabs button>span {
+    font-size: 9px;
+  }
+
+  .mini-website {
+    padding: 17px 18px;
+    min-height: 253px;
+  }
+
+  .mini-website h2 {
+    font-size: 35px;
+  }
+
+  .mini-site-nav {
+    font-size: 9px;
+  }
+
+  .mini-site-eyebrow {
+    font-size: 6px;
+    letter-spacing: 1px;
+  }
+
+  .mini-flower {
+    right: -33px;
+    bottom: -22px;
+  }
+
+  .mini-flower span {
+    font-size: 129px;
+  }
+
+  .playground-bottom>span {
+    font-size: 8px;
+  }
+
+  .tag-code {
+    right: 0;
+    top: 25px;
+    font-size: 9px;
+  }
+
+  .stage-star {
+    width: 51px;
+    height: 51px;
+    left: 0;
+    top: 28px;
+  }
+
+  .tag-note {
+    bottom: 20px;
+    left: -1px;
+    font-size: 9px;
+    padding: 9px 12px;
+  }
+
+  .tag-note span {
+    font-size: 18px;
+  }
+
+  .playground-caption {
+    bottom: -14px;
+    right: 0;
+    font-size: 9px;
+  }
+
+  .writing-playground, .terminal-playground {
+    min-height: 253px;
+    padding: 18px;
+  }
+
+  .after-copy {
+    font-size: 25px;
+  }
+
+  .before-copy {
+    font-size: 11px;
+  }
+
+  .tone-buttons button {
+    font-size: 7px;
+    padding: 5px 7px;
+  }
+
+  .terminal-playground ol {
+    font-size: 9px;
+  }
+
+  .terminal-playground>code {
+    font-size: 11px;
+  }
+
+  .run-demo {
+    font-size: 8px;
+  }
+
+  .ticker-group {
+    padding-block: 18px;
+    gap: 24px;
+  }
+
+  .ticker-group span {
+    font-size: 17px;
+  }
+
+  .ticker-group b {
+    font-size: 24px;
+  }
+
+  .studio-section-head {
+    gap: 25px;
+    margin-bottom: 30px;
+  }
+
+  .index-label {
+    font-size: 7px;
+    letter-spacing: 1.3px;
+    margin-bottom: 22px;
+  }
+
+  .studio-section-head h2, .human-copy h2 {
+    font-size: 43px;
+    letter-spacing: -2px;
+  }
+
+  .section-side {
+    gap: 22px;
+  }
+
+  .section-side>p, .section-description {
+    font-size: 12px;
+  }
+
+  .work-filters {
+    gap: 7px;
+  }
+
+  .work-filters button {
+    padding: 9px 13px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .project-art {
+    height: 354px;
+    padding: 26px;
+  }
+
+  .editorial-title {
+    font-size: 55px;
+    margin-top: 33px;
+  }
+
+  .editorial-stamp {
+    right: 23px;
+    height: 83px;
+    width: 83px;
+    font-size: 8px;
+    bottom: 92px;
+  }
+
+  .editorial-scribble {
+    display: block;
+    right: 17%;
+    font-size: 60px;
+  }
+
+  .art-topline {
+    font-size: 7px;
+  }
+
+  .preview-trigger {
+    right: 17px;
+    bottom: 17px;
+    padding: 12px 15px;
+    font-size: 10px;
+  }
+
+  .ledger-window {
+    width: 82%;
+    margin-top: 32px;
+    padding: 21px;
+  }
+
+  .ledger-window-head {
+    font-size: 15px;
+  }
+
+  .ledger-caption {
+    font-size: 6px;
+  }
+
+  .ledger-figure {
+    font-size: 41px;
+  }
+
+  .animated-bars {
+    height: 60px;
+  }
+
+  .app-badge {
+    width: 78px;
+    height: 78px;
+    font-size: 12px;
+    right: 17px;
+    top: 55px;
+  }
+
+  .project-topics {
+    font-size: 7px;
+    gap: 10px;
+  }
+
+  .project-info {
+    padding-top: 21px;
+  }
+
+  .project-info h3 {
+    font-size: 24px;
+  }
+
+  .project-info>p {
+    font-size: 12px;
+  }
+
+  .wide-project {
+    margin-top: 0;
+  }
+
+  .wide-project .project-info {
+    padding: 24px;
+  }
+
+  .automation-art {
+    min-height: 200px;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .automation-symbol {
+    font-size: 45px;
+  }
+
+  .automation-path {
+    font-size: 9px;
+    gap: 8px;
+  }
+
+  .automation-path i {
+    width: 18px;
+  }
+
+  .honest-note {
+    font-size: 9px;
+  }
+
+  .offer-card {
+    padding: 28px;
+  }
+
+  .offer-card h3 {
+    font-size: 33px;
+  }
+
+  .offer-card li {
+    font-size: 11px;
+  }
+
+  .human-section {
+    gap: 48px;
+  }
+
+  .human-art {
+    width: calc(100% - 12px);
+    min-height: 380px;
+  }
+
+  .human-monogram {
+    font-size: 206px;
+  }
+
+  .human-copy>p:not(.index-label) {
+    font-size: 13px;
+  }
+
+  .human-details summary {
+    font-size: 11px;
+  }
+
+  .human-copy .quiet-link {
+    font-size: 11px;
+  }
+
+  .sticker-one {
+    top: 95px;
+    font-size: 19px;
+  }
+
+  .sticker-two {
+    font-size: 83px;
+  }
+
+  .enquiry-section {
+    padding-block: 52px;
+  }
+
+  .enquiry-copy .index-label {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .enquiry-copy h2 {
+    font-size: 75px;
+    letter-spacing: -4px;
+  }
+
+  .enquiry-copy h2>span {
+    font-size: 88px;
+    margin-left: 30px;
+  }
+
+  .enquiry-copy>p:not(.index-label):not(.copy-status) {
+    font-size: 13px;
+  }
+
+  .direct-contact>a {
+    font-size: 15px;
+  }
+
+  .direct-contact {
+    margin-top: 25px;
+  }
+
+  .brief-builder {
+    padding: 24px 21px;
+  }
+
+  .brief-title h3 {
+    font-size: 23px;
+  }
+
+  .brief-title {
+    gap: 8px;
+  }
+
+  .brief-builder>p {
+    font-size: 10px;
+  }
+
+  .brief-services label>span {
+    font-size: 9px;
+    padding: 8px 12px;
+  }
+
+  .brief-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .brief-field input, .brief-field select, .brief-field textarea {
+    font-size: 12px;
+  }
+
+  .brief-result-actions {
+    gap: 12px;
+  }
+
+  .footer-top .studio-brand>span:last-child {
+    font-size: 11px;
+  }
+
+  .footer-top>div>span {
+    display: none;
+  }
+
+  .footer-top>div>a {
+    font-size: 9px;
+  }
+
+  .giant-signature {
+    font-size: 22vw;
+    letter-spacing: -6px;
+    margin-block: 35px;
+  }
+
+  .footer-bottom {
+    font-size: 8px;
+  }
+
+  .dialog-header {
+    padding: 19px 20px;
+  }
+
+  .dialog-header h2 {
+    font-size: 23px;
+  }
+
+  .dialog-content {
+    padding: 20px;
+  }
+
+  .dialog-editorial {
+    padding: 23px;
+  }
+
+  .dialog-editorial h3 {
+    font-size: 32px;
+  }
+
+  .dialog-editorial>span {
+    font-size: 6px;
+  }
+
+  .dialog-footer {
+    padding: 17px 20px;
+  }
+
+  .dialog-footer>span {
+    font-size: 6px;
+  }
+
+  .dialog-terminal {
+    padding: 20px;
+  }
+
+  .dialog-terminal pre {
+    font-size: 11px;
+  }
+
+  #ledger-frame {
+    height: 490px;
+  }
+
+  .process-step, .expect-list li, .scope-card {
+    padding: 24px 20px;
+  }
+
+  .step-number {
+    font-size: 36px;
+  }
+
+  .expect-list li>span {
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .studio-home [data-reveal] {
+    opacity: 1 !important;
+    translate: none !important;
+  }
+}
+
+@media print {
+  .studio-home {
+    --canvas: white;
+    --text: black;
+    --soft: #444;
+    --edge: #bbb;
+    color: black;
+  }
+
+  .header-shell, .creation-stage, .ticker-band, .header-tools, .reading-progress, .brief-builder, .preview-trigger, .inline-preview, .work-filters {
+    display: none !important;
+  }
+
+  .intro-stage, .human-section, .enquiry-layout {
+    display: block;
+  }
+
+  .studio-home [data-reveal] {
+    opacity: 1 !important;
+    translate: none !important;
+  }
+
+  .studio-home .wrap {
+    width: 100%;
+  }
+
+  .studio-section {
+    padding-block: 35px;
+  }
+
+  .project-art {
+    height: 300px;
+  }
+
+  .giant-signature {
+    font-size: 100px;
+  }
+}

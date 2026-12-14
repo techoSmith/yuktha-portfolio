@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf7ee">
+  <meta name="description" content="A personal project case study: a Python command-line tool for collecting freelance leads, drafting proposals, and tracking a project pipeline.">
+  <title>Freelance workflow assistant — Yuktha C M</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/fonts.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/reading.css">
+  <script src="../js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to project</a>
+  <header class="site-header wrap">
+    <a class="brand" href="../index.html" aria-label="Yuktha C M, home">yuktha<span class="brand-dot">.</span></a>
+    <a class="back-link" href="../work.html">← Back to the shelf</a>
+  </header>
+  <main id="main" class="wrap">
+    <div class="page-intro">
+      <p class="eyebrow">BEHIND THE BUILD / PERSONAL PROJECT</p>
+      <h1>A little less admin.<br>A little more doing.</h1>
+      <p class="lead">A Python command-line assistant that brings freelance leads, proposal drafts, and project statuses into one local workflow.</p>
+      <div class="page-meta">
+        <span>Python</span>
+        <span>CSV &amp; API integrations</span>
+        <span>Self-initiated, AI-assisted build</span>
+      </div>
+    </div>
+    <div class="article-layout">
+      <aside class="article-aside">
+        <h2>PROJECT NOTES</h2>
+        <nav aria-label="Case study sections">
+          <a href="#problem">The starting point</a>
+          <a href="#workflow">The workflow</a>
+          <a href="#choices">Technical choices</a>
+          <a href="#scope">Scope &amp; next steps</a>
+        </nav>
+        <p>This is the local tool created for my own freelance search. It is a personal project, not a commercial client deployment.</p>
+      </aside>
+      <article class="prose" aria-label="Freelance assistant case study">
+        <dl class="case-summary">
+          <div>
+            <dt>Type</dt>
+            <dd>Command-line tool</dd>
+          </div>
+          <div>
+            <dt>Storage</dt>
+            <dd>Local CSV &amp; JSON files</dd>
+          </div>
+          <div>
+            <dt>Approach</dt>
+            <dd>AI-assisted development</dd>
+          </div>
+        </dl>
+        <h2 id="problem">The starting point</h2>
+        <p>Searching for freelance work involves more than finding a listing. There’s the job description to keep, a proposal to draft, and a follow-up to remember. Spreading those across browser tabs and notes makes it easy to lose track.</p>
+        <p>The goal was a small tool I could run from my computer: collect opportunities, prepare a first draft, and keep a record of what happened next.</p>
+        <h2 id="workflow">One workflow, a few commands</h2>
+        <p>The tool reads listings from configured public job-board feeds and supports manually entering a lead. It stores each lead with an ID so the same entry can move through the pipeline.</p>
+        <pre aria-label="Example CLI commands"><code>python agent.py leads scan
+python agent.py leads show 1
+python agent.py apply 1
+python agent.py set 1 applied
+python agent.py report</code></pre>
+        <p>A proposal command combines the saved profile with the lead details and writes the resulting draft to a local text file. The user reviews the draft and sends it separately. Statuses such as applied, replied, won, and paid are recorded manually.</p>
+        <div class="article-callout">
+          <p><strong>The useful part:</strong> the listing, draft, and next action are connected by one lead ID. The tool supports the workflow; it doesn’t guarantee work or automatically submit applications.</p>
+        </div>
+        <h2 id="choices">Technical choices</h2>
+        <ul>
+          <li><strong>Python’s standard library</strong> for the command-line interface, HTTP requests, JSON, and CSV handling.</li>
+          <li><strong>Local files</strong> to make the pipeline inspectable without a database server.</li>
+          <li><strong>Switchable AI providers</strong> for drafting, with a template option when an API isn’t configured or a request fails.</li>
+          <li><strong>Separate modules</strong> for leads, proposals, writing, coding, configuration, and pipeline reporting.</li>
+        </ul>
+        <h2 id="scope">An early project, with room to improve</h2>
+        <p>This project was created with substantial AI coding assistance. My role was defining the freelance workflow and using the tool in my own search. The code and generated drafts still need review rather than being treated as production-ready output.</p>
+        <p>Lead relevance is an ongoing limitation: a remote listing may require a particular location, level of experience, or full-time availability. Improving those checks would be more useful than simply collecting a larger number of listings.</p>
+        <p>The next improvements would be more precise filtering, better follow-up dates, and clearer handling of incomplete profile information.</p>
+        <p class="article-credit">This page documents the local project. It does not expose private configuration, contact data from the pipeline, or API keys. No client outcomes or income figures are claimed.</p>
+      </article>
+    </div>
+    <nav class="project-rail" aria-label="More projects">
+      <span class="rail-label">KEEP EXPLORING</span>
+      <a href="../projects/little-ledger.html">Little Ledger demo <span aria-hidden="true">↗</span></a>
+      <a href="../samples/learning-to-code.html">Writing sample <span aria-hidden="true">↗</span></a>
+      <a class="rail-shelf" href="../work.html">The whole shelf <span aria-hidden="true">↗</span></a>
+    </nav>
+    <section class="subpage-cta" aria-label="Explore web demo">
+      <div>
+        <h2>Prefer to try something?</h2>
+        <p>Little Ledger is a small browser project you can use right now.</p>
+      </div>
+      <a class="button button-dark" href="little-ledger.html">Open the interactive demo <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+  <footer class="site-footer wrap">
+    <a class="brand" href="../index.html">yuktha<span class="brand-dot">.</span></a>
+    <p>© <span data-year>2026</span> Yuktha C M.</p>
+    <a class="text-link" href="../index.html#contact">Get in touch <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>
